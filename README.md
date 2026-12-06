@@ -1,4 +1,4 @@
-# dirsort (DirectorySorter v2 — Rust)
+# dirsort (DirectorySorter v2 | Coded in Rust)
 
 A blazing-fast, **AI-powered directory organizer, semantic renamer, and project analyzer** rewritten from scratch in **Rust** with an **interactive terminal UI (`ratatui`)**, **multi-provider free AI support**, **smart project fingerprinting**, and **full transactional Undo**.
 
